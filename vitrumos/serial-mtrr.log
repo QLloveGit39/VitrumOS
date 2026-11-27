@@ -1,0 +1,20 @@
+
+VitrumOS 0.2.0 - M2 kernel
+magic=0x36D76289 mbi=0x00A3F5E0
+fb 0x00000400x0x00000300 @ 0xFD000000
+PMM: usable=0x0000007FMB free=0x00000075MB maxpage=0x00007FE0
+gdt ok
+idt ok
+pic remapped
+pit 1000 Hz
+fb bytes=0x00300000 mtrr_type_before=0
+mtrr: want 0xFD000000..+0x00400000 ranges=8
+mtrr: range 0 base=0x80000000 size=0x80000000 type=0 (covers fb)
+mtrr: retyped covering range UC -> WC
+gfx init OK (RAM backbuffer -> VRAM present)
+ps2 init
+M2 entering interactive loop
+heap test: 1K=0x00A40008 4K=0x00A40410 16K=0x00A41418
+baked static scene in 1465 ms
+perf: 60 fps  restore=1033916 draw=9658643 present=1015118 px=104262
+perf: 60 fps  restore=1061359 draw=9740998 present=968626 px=104262

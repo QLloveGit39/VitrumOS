@@ -1,0 +1,21 @@
+
+VitrumOS 0.3.0 - M3 glass desktop
+magic=0x36D76289 mbi=0x00D6B4A0
+fb 0x00000400x0x00000300 @ 0xFD000000
+PMM: usable=0x0000007FMB free=0x00000072MB maxpage=0x00007FE0
+gdt ok
+idt ok
+pic remapped
+pit 1000 Hz
+fb bytes=0x00300000 mtrr_type_before=0
+mtrr: want 0xFD000000..+0x00400000 ranges=8
+mtrr: range 0 base=0x80000000 size=0x80000000 type=0 (covers fb)
+mtrr: retyped covering range UC -> WC
+gfx init OK (RAM backbuffer -> VRAM present)
+mouse id=0 pkt=3 pkt=3
+ps2 init
+M3 entering desktop loop
+wallpaper baked
+wm: surface arena at 0x00D8C000
+M3 desktop up
+mouse dx=20 dy=244 resync=0
