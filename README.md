@@ -14,8 +14,8 @@ Dự án hệ điều hành cá nhân thử nghiệm (**M3 milestone**), đang t
 ## 🗂️ Cấu trúc repository
 
 - `vitrumos/` — mã nguồn chính của hệ điều hành (chủ yếu viết bằng **C** và **Python**).
-- [`LICENSE`](https://github.com/QLloveGit39/VitrumOS/blob/main/LICENSE) — giấy phép **Apache License 2.0**.
-- [`README.md`](https://github.com/QLloveGit39/VitrumOS/blob/main/README.md) — tài liệu tổng quan dự án.
+- [`LICENSE`](https://github.com/congahub/VitrumOS/blob/main/LICENSE) — giấy phép **Apache License 2.0**.
+- [`README.md`](https://github.com/congahub/VitrumOS/blob/main/README.md) — tài liệu tổng quan dự án.
 
 ---
 
@@ -25,5 +25,5 @@ Dự án hệ điều hành cá nhân thử nghiệm (**M3 milestone**), đang t
 
 1. **Clone repository:**
    ```bash
-   git clone [https://github.com/QLloveGit39/VitrumOS.git](https://github.com/QLloveGit39/VitrumOS.git)
+   git clone [https://github.com/congahub/VitrumOS.git](https://github.com/congahub/VitrumOS.git)
    cd VitrumOS
